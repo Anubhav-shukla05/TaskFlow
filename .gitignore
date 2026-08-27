@@ -1,0 +1,3 @@
+taskflow.db
+__pycache__/
+*.pyc
